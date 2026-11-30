@@ -103,7 +103,7 @@ orion-link-backend/
 │   ├── dtos/                       # Data Transfer Objects polimórficos
 │   ├── middlewares/                # AuthMiddleware (RBAC + no-store), ErrorMiddleware, RateLimit, SecurityHeaders
 │   ├── repositories/               # Acceso a datos parametrizado con mysql2/promise
-│   ├── routes/                     # Enrutador principal /api/v1 con inyección de dependencias
+│   ├── routes/                     # index.js (agregador /api/v1), container.js (DI) y 11 *.routes.js por entidad
 │   ├── services/                   # Lógica de dominio, TokenService (jti revocable) y correlación NOC
 │   ├── utils/                      # AppError (polimórfico), Logger y OpticalTelemetryClassifier
 │   ├── validators/                 # Esquemas de validación con express-validator
@@ -157,6 +157,20 @@ orion-link-backend/
 | **Fallas Masivas** | `GET /outages`, `POST /outages`, `PUT /outages/:id/resolve` | Consulta general; mutación `admin`/`support_agent` | Alertas tempranas de caída de Caja NAP o corte de fibra. |
 | **Tickets Soporte** | `GET /tickets`, `GET /tickets/:id`, `POST /tickets`, `PUT /tickets/:id/status`, `POST /tickets/:id/comments` | Todos los roles con filtro RBAC | Creación, triaje, SLA y bitácora de comentarios públicos/internos. |
 | **Cuadrillas y Despacho** | `GET /crews`, `GET /dispatches`, `POST /dispatches`, `PUT /dispatches/:id/state`, `PUT /dispatches/:id/complete` | `admin`, `support_agent`, `field_tech` | Despacho a campo y cierre con certificación óptica en `dBm`. |
+
+## Documentación Técnica del Proyecto
+
+| Documento | Propósito |
+|---|---|
+| [`IA_CONTENT.md`](./IA_CONTENT.md) | Contexto integral de negocio FTTH/GPON, flujo E2E y roles para agentes e ingenieros. |
+| [`ARCHITECTURE.md`](./ARCHITECTURE.md) | Arquitectura 100% OOP, árbol de directorios completo, rutas por entidad y modelo InnoDB 3NF. |
+| [`STACK_TECH.md`](./STACK_TECH.md) | Lenguajes, Node.js 20+ ESM, versiones de dependencias, MySQL 8.0, Docker y Railway. |
+| [`SECURITY.md`](./SECURITY.md) | Controles JWT/RBAC/CORS/SQLi y regla explícita de prohibición de lectura sobre `.env`. |
+| [`DECISIONS.md`](./DECISIONS.md) | Registro de Decisiones de Arquitectura (`ADR-001` a `ADR-010`). |
+| [`TASK.md`](./TASK.md) | Tareas ejecutadas trazadas contra cada ADR desde `v1.0.0` hasta la fase actual. |
+| [`AGENTS.md`](./AGENTS.md) | Roles de agentes de ingeniería, reglas operativas del repo y modelos de IA empleados. |
+| [`SKILLS.md`](./SKILLS.md) | Habilidades (`skills`) implementadas a los agentes y artefactos generados. |
+| [`CHANGELOG.md`](./CHANGELOG.md) | Historial cronológico de versiones (`v1.0.0` → `v1.5.0`) bajo formato Keep a Changelog. |
 
 ## Autoría
 
