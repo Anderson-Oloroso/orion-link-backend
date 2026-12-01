@@ -155,22 +155,23 @@ orion-link-backend/
 │   └── server.js                          # Arranque HTTP + bootstrap MySQL
 ├── tests/
 │   └── orion-oop.test.js                  # Pruebas unitarias nativas (node:test)
+├── planning/
+│   ├── AGENTS.md
+│   ├── ARCHITECTURE.md
+│   ├── DECISIONS.md
+│   ├── IA_CONTENT.md
+│   ├── SECURITY.md
+│   ├── SKILLS.md
+│   ├── STACK_TECH.md
+│   └── TASK.md
 ├── .dockerignore
 ├── .env.example                           # Única plantilla de variables permitida para lectura
 ├── .gitignore
-├── AGENTS.md
-├── ARCHITECTURE.md
 ├── CHANGELOG.md
-├── DECISIONS.md
 ├── docker-compose.yml
 ├── Dockerfile
-├── IA_CONTENT.md
 ├── package.json
-├── README.md
-├── SECURITY.md
-├── SKILLS.md
-├── STACK_TECH.md
-└── TASK.md
+└── README.md
 ```
 
 ---

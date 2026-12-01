@@ -117,6 +117,8 @@ orion-link-backend/
 ├── docker-compose.yml
 ├── Dockerfile
 ├── package.json
+├── planning/                       # Documentación técnica unificada (IA_CONTENT, ARCHITECTURE, STACK_TECH, SECURITY, DECISIONS, TASK, AGENTS, SKILLS)
+├── CHANGELOG.md
 └── README.md
 ```
 
@@ -158,19 +160,19 @@ orion-link-backend/
 | **Tickets Soporte** | `GET /tickets`, `GET /tickets/:id`, `POST /tickets`, `PUT /tickets/:id/status`, `POST /tickets/:id/comments` | Todos los roles con filtro RBAC | Creación, triaje, SLA y bitácora de comentarios públicos/internos. |
 | **Cuadrillas y Despacho** | `GET /crews`, `GET /dispatches`, `POST /dispatches`, `PUT /dispatches/:id/state`, `PUT /dispatches/:id/complete` | `admin`, `support_agent`, `field_tech` | Despacho a campo y cierre con certificación óptica en `dBm`. |
 
-## Documentación Técnica del Proyecto
+## Documentación Técnica del Proyecto (`planning/`)
 
 | Documento | Propósito |
 |---|---|
-| [`IA_CONTENT.md`](./IA_CONTENT.md) | Contexto integral de negocio FTTH/GPON, flujo E2E y roles para agentes e ingenieros. |
-| [`ARCHITECTURE.md`](./ARCHITECTURE.md) | Arquitectura 100% OOP, árbol de directorios completo, rutas por entidad y modelo InnoDB 3NF. |
-| [`STACK_TECH.md`](./STACK_TECH.md) | Lenguajes, Node.js 20+ ESM, versiones de dependencias, MySQL 8.0, Docker y Railway. |
-| [`SECURITY.md`](./SECURITY.md) | Controles JWT/RBAC/CORS/SQLi y regla explícita de prohibición de lectura sobre `.env`. |
-| [`DECISIONS.md`](./DECISIONS.md) | Registro de Decisiones de Arquitectura (`ADR-001` a `ADR-010`). |
-| [`TASK.md`](./TASK.md) | Tareas ejecutadas trazadas contra cada ADR desde `v1.0.0` hasta la fase actual. |
-| [`AGENTS.md`](./AGENTS.md) | Roles de agentes de ingeniería, reglas operativas del repo y modelos de IA empleados. |
-| [`SKILLS.md`](./SKILLS.md) | Habilidades (`skills`) implementadas a los agentes y artefactos generados. |
-| [`CHANGELOG.md`](./CHANGELOG.md) | Historial cronológico de versiones (`v1.0.0` → `v1.5.0`) bajo formato Keep a Changelog. |
+| [`planning/IA_CONTENT.md`](./planning/IA_CONTENT.md) | Contexto integral de negocio FTTH/GPON, flujo E2E y roles para agentes e ingenieros. |
+| [`planning/ARCHITECTURE.md`](./planning/ARCHITECTURE.md) | Arquitectura 100% OOP, árbol de directorios completo, rutas por entidad y modelo InnoDB 3NF. |
+| [`planning/STACK_TECH.md`](./planning/STACK_TECH.md) | Lenguajes, Node.js 20+ ESM, versiones de dependencias, MySQL 8.0, Docker y Railway. |
+| [`planning/SECURITY.md`](./planning/SECURITY.md) | Controles JWT/RBAC/CORS/SQLi y regla explícita de prohibición de lectura sobre `.env`. |
+| [`planning/DECISIONS.md`](./planning/DECISIONS.md) | Registro de Decisiones de Arquitectura (`ADR-001` a `ADR-010`). |
+| [`planning/TASK.md`](./planning/TASK.md) | Tareas ejecutadas trazadas contra cada ADR desde `v1.0.0` hasta la fase actual. |
+| [`planning/AGENTS.md`](./planning/AGENTS.md) | Roles de agentes de ingeniería, reglas operativas del repo y modelos de IA empleados. |
+| [`planning/SKILLS.md`](./planning/SKILLS.md) | Habilidades (`skills`) implementadas a los agentes y artefactos generados. |
+| [`CHANGELOG.md`](./CHANGELOG.md) | Historial cronológico de versiones (`v1.0.0` → `v1.5.1`) bajo formato Keep a Changelog. |
 
 ## Autoría
 

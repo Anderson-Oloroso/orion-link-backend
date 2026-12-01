@@ -9,7 +9,7 @@
 >
 > Esta prohibición aplica de manera absoluta a **todo agente de IA, subagente, herramienta automatizada, script de diagnóstico o colaborador**.
 >
-> - **ÚNICAMENTE está permitido leer el archivo [`.env.example`](./.env.example)** para consultar nombres de variables, puertos de referencia y estructura de configuración.
+> - **ÚNICAMENTE está permitido leer el archivo [`.env.example`](../.env.example)** para consultar nombres de variables, puertos de referencia y estructura de configuración.
 > - El archivo `.env` está excluido explícitamente en `.gitignore` y `.dockerignore` y jamás debe aparecer en commits, logs, prompts, respuestas ni documentación.
 
 ---
