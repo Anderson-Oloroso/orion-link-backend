@@ -55,4 +55,4 @@ Este documento sintetiza el conocimiento funcional, técnico y operativo del rep
 | Componente | Repositorio GitHub | URL en Producción |
 |---|---|---|
 | **Backend (`orion-link-backend`)** | [github.com/Anderson-Oloroso/orion-link-backend](https://github.com/Anderson-Oloroso/orion-link-backend) | [`https://orion-link-backend-production.up.railway.app/api/v1/health`](https://orion-link-backend-production.up.railway.app/api/v1/health) · Swagger: [`/api-docs`](https://orion-link-backend-production.up.railway.app/api-docs) |
-| **Frontend (`orion-link-frontend`)** | [github.com/Anderson-Oloroso/orion-link-frontend](https://github.com/Anderson-Oloroso/orion-link-frontend) | [`https://orion-link-frontend.netlify.app`](https://orion-link-frontend.netlify.app) |
+| **Frontend (`orion-link-frontend`)** | [github.com/Anderson-Oloroso/orion-link-frontend](https://github.com/Anderson-Oloroso/orion-link-frontend) | [`https://orion-link.netlify.app`](https://orion-link.netlify.app) |

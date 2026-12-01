@@ -11,7 +11,7 @@ API REST empresarial y motor de operaciones FTTH para **Orion Link**, un Sistema
 | Componente | Plataforma Cloud / URL en Vivo | Enlace Oficial en GitHub |
 |---|---|---|
 | **`orion-link-backend`** *(este repositorio)* | **Railway (Node.js 20+ + MySQL 8.0 InnoDB):** [`https://orion-link-backend-production.up.railway.app/api/v1/health`](https://orion-link-backend-production.up.railway.app/api/v1/health) · **Swagger UI:** [`/api-docs`](https://orion-link-backend-production.up.railway.app/api-docs) | [github.com/Anderson-Oloroso/orion-link-backend](https://github.com/Anderson-Oloroso/orion-link-backend) |
-| **`orion-link-frontend`** *(repositorio hermano)* | **Netlify (HTML5, CSS3 Bitema & Vanilla JS OOP Multipágina):** [`https://orion-link-frontend.netlify.app`](https://orion-link-frontend.netlify.app) | [github.com/Anderson-Oloroso/orion-link-frontend](https://github.com/Anderson-Oloroso/orion-link-frontend) |
+| **`orion-link-frontend`** *(repositorio hermano)* | **Netlify (HTML5, CSS3 Bitema & Vanilla JS OOP Multipágina):** [`https://orion-link.netlify.app`](https://orion-link.netlify.app) | [github.com/Anderson-Oloroso/orion-link-frontend](https://github.com/Anderson-Oloroso/orion-link-frontend) |
 
 ---
 
