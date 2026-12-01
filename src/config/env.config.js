@@ -19,6 +19,25 @@ export class EnvConfig {
         return process.env.API_PREFIX || '/api/v1';
     }
 
+    static get trustProxy() {
+        const raw = process.env.TRUST_PROXY_HOPS;
+        if (raw === undefined || raw === null || String(raw).trim() === '') {
+            return 1;
+        }
+        const normalized = String(raw).trim().toLowerCase();
+        if (normalized === 'false' || normalized === '0') {
+            return false;
+        }
+        if (normalized === 'true') {
+            return true;
+        }
+        const hops = Number(normalized);
+        if (Number.isInteger(hops) && hops > 0) {
+            return hops;
+        }
+        return 1;
+    }
+
     static get db() {
         return {
             host: process.env.DB_HOST || process.env.MYSQLHOST || '127.0.0.1',

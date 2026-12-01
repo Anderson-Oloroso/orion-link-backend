@@ -26,6 +26,7 @@ export class App {
     }
 
     initializeMiddlewares() {
+        this.#app.set('trust proxy', EnvConfig.trustProxy);
         const allowedOrigins = EnvConfig.corsOrigins;
 
         this.#app.use(SecurityHeadersMiddleware.apply);
@@ -47,7 +48,8 @@ export class App {
                     }
                     return callback(new ForbiddenError(`Origen CORS no autorizado por Orion Link: ${origin}`));
                 },
-                credentials: true
+                credentials: true,
+                exposedHeaders: ['Retry-After', 'RateLimit-Limit', 'RateLimit-Remaining', 'RateLimit-Reset']
             })
         );
         this.#app.use(cookieParser());
