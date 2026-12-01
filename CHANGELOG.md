@@ -4,16 +4,23 @@ Todos los cambios relevantes de este repositorio se documentan siguiendo el form
 
 ---
 
+## [1.5.1] - 2026-12-01
+
+### Cambiado
+- Unificación de los 8 documentos de planificación, arquitectura y gobernanza (`IA_CONTENT.md`, `ARCHITECTURE.md`, `STACK_TECH.md`, `SECURITY.md`, `DECISIONS.md`, `TASK.md`, `AGENTS.md`, `SKILLS.md`) dentro de la carpeta dedicada [`planning/`](./planning/ARCHITECTURE.md), manteniendo `README.md` y `CHANGELOG.md` en la raíz del repositorio y actualizando todos los enlaces cruzados.
+
+---
+
 ## [1.5.0] - 2026-11-30
 
 ### Añadido
 - Contenedor explícito de inyección de dependencias [`src/routes/container.js`](./src/routes/container.js) compartiendo las instancias de repositorios, servicios y controladores.
 - Separación completa de rutas en **11 sub-enrutadores independientes por entidad**: `auth.routes.js`, `user.routes.js`, `plan.routes.js`, `contract.routes.js`, `topology.routes.js`, `diagnostic.routes.js`, `outage.routes.js`, `ticket.routes.js`, `crew.routes.js`, `dispatch.routes.js` y `dashboard.routes.js`.
-- Suite completa de gobernanza y documentación técnica: [`IA_CONTENT.md`](./IA_CONTENT.md), [`ARCHITECTURE.md`](./ARCHITECTURE.md), [`STACK_TECH.md`](./STACK_TECH.md), [`SECURITY.md`](./SECURITY.md) (con prohibición explícita de lectura sobre `.env`), [`DECISIONS.md`](./DECISIONS.md), [`TASK.md`](./TASK.md), [`AGENTS.md`](./AGENTS.md), [`SKILLS.md`](./SKILLS.md) y este `CHANGELOG.md`.
+- Suite completa de gobernanza y documentación técnica: [`IA_CONTENT.md`](./planning/IA_CONTENT.md), [`ARCHITECTURE.md`](./planning/ARCHITECTURE.md), [`STACK_TECH.md`](./planning/STACK_TECH.md), [`SECURITY.md`](./planning/SECURITY.md) (con prohibición explícita de lectura sobre `.env`), [`DECISIONS.md`](./planning/DECISIONS.md), [`TASK.md`](./planning/TASK.md), [`AGENTS.md`](./planning/AGENTS.md), [`SKILLS.md`](./planning/SKILLS.md) y este `CHANGELOG.md`.
 
 ### Cambiado
 - Refactorizado [`src/routes/index.js`](./src/routes/index.js) como agregador limpio que monta los 11 sub-enrutadores sobre `/api/v1`.
-- Reacondicionado [`AGENTS.md`](./AGENTS.md) con roles públicos de ingeniería, reglas estrictas del repositorio y modelos de IA empleados.
+- Reacondicionado [`AGENTS.md`](./planning/AGENTS.md) con roles públicos de ingeniería, reglas estrictas del repositorio y modelos de IA empleados.
 
 ---
 
