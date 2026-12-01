@@ -8,7 +8,7 @@ Este documento define las directrices operativas para cualquier agente de IA que
 
 1. **Prohibición Absoluta de Lectura de Secretos (`.env`):**
    - Todo agente tiene **estrictamente prohibido** leer, abrir, imprimir, indexar o copiar `.env`.
-   - Para consultar variables de entorno, puertos o formato de configuración solo se permite leer [`.env.example`](./.env.example).
+   - Para consultar variables de entorno, puertos o formato de configuración solo se permite leer [`.env.example`](../.env.example).
 2. **Convenciones de Arquitectura OOP y Rutas:**
    - Respetar las capas `routes (11 módulos *.routes.js + container.js + index.js) → middlewares/validators → controllers → services → repositories → MySQL 8.0 InnoDB`.
    - Toda nueva clase de dominio debe heredar de `src/core/base.*.js` y emitir errores tipados de la jerarquía `AppError`.
@@ -24,7 +24,7 @@ Este documento define las directrices operativas para cualquier agente de IA que
 
 | Rol de Ingeniería | Fase / Alcance | Responsabilidad y Entregables |
 |---|---|---|
-| **Líder de Ciclo de Ingeniería y Arquitectura** | Concepción, diseño OOP y modularización (`v1.0.0`, `v1.4.0`, `v1.5.0`) | Redactar [`requirements/requirements.md`](./requirements/requirements.md), diseñar la arquitectura 100% OOP (`src/core/`, `AppError`, DI en [`src/routes/container.js`](./src/routes/container.js)) y liderar la separación en 11 módulos de rutas por entidad. |
+| **Líder de Ciclo de Ingeniería y Arquitectura** | Concepción, diseño OOP y modularización (`v1.0.0`, `v1.4.0`, `v1.5.0`) | Redactar [`requirements/requirements.md`](../requirements/requirements.md), diseñar la arquitectura 100% OOP (`src/core/`, `AppError`, DI en [`src/routes/container.js`](../src/routes/container.js)) y liderar la separación en 11 módulos de rutas por entidad. |
 | **Ingeniero de Bases de Datos y Rendimiento** | Diseño DDL/DML/DQL y normalización 3NF (`v1.0.0`, `v1.3.0`, `v1.4.1`) | Diseñar las 13 tablas InnoDB, triggers y Stored Procedures (`sp_run_remote_diagnostic`, `sp_complete_dispatch_order`), purgar scripts `.sql` duplicados, ajustar `docker-compose.yml`, agregar `SELECT DISTINCT` en `DispatchRepository` y resolver la regla de arco vía `trg_before_insert_dispatch_order`. |
 | **Líder de Entrega y Gitflow** | Control de versiones y releases (`v1.0.0` – `v1.5.0`) | Estructurar commits atómicos convencionales por módulo/capa, ejecutar fusiones `--no-ff` (`feature/*` → `develop` → `main`), crear tags SemVer y sincronizar `origin` en GitHub. |
 | **Auditor de Seguridad** | Sesiones, RBAC y endurecimiento (`v1.1.0`, `v1.4.0`, `v1.5.0`) | Implementar revocación JWT por `jti` (`TokenService`), cabeceras `Cache-Control: no-store`, eliminar contraseñas demo de `AuthService`, validar CORS/RateLimit y fijar en [`SECURITY.md`](./SECURITY.md) la regla explícita sobre `.env`. |
