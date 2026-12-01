@@ -4,6 +4,21 @@ Todos los cambios relevantes de este repositorio se documentan siguiendo el form
 
 ---
 
+## [1.5.2] - 2026-12-01
+
+### Añadido
+- Propiedad `EnvConfig.trustProxy` (`TRUST_PROXY_HOPS=1` en `.env.example`) para resolver la IP real del cliente detrás de proxies inversos y Docker/Railway.
+- Exposición explícita de cabeceras estándar de Rate Limit en `cors()` (`exposedHeaders: ['Retry-After', 'RateLimit-Limit', 'RateLimit-Remaining', 'RateLimit-Reset']`).
+- Método estático `RateLimitMiddleware.formatWaitWindow(windowMs)` para calcular dinámicamente mensajes de espera en segundos o minutos.
+- Pruebas unitarias deterministas de seguridad/rate-limit en [`tests/orion-oop.test.js`](./tests/orion-oop.test.js) y scripts de operación `docker:*` y `qa:*` en [`package.json`](./package.json).
+
+### Corregido
+- Aislamiento por IP cliente en `express-rate-limit` habilitando `app.set('trust proxy', EnvConfig.trustProxy)` en [`src/app.js`](./src/app.js).
+- Exención de `/health` y `/api/v1/health` en `RateLimitMiddleware.globalLimiter()` para evitar que sondas de salud consuman cuota de usuarios.
+- Eliminación del texto fijo `"Espere 15 minutos."` en [`src/middlewares/rate-limit.middleware.js`](./src/middlewares/rate-limit.middleware.js).
+
+---
+
 ## [1.5.1] - 2026-12-01
 
 ### Cambiado

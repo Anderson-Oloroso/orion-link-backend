@@ -30,7 +30,14 @@
     "start": "node src/server.js",
     "dev": "nodemon -L src/server.js",
     "test": "node --test tests/orion-oop.test.js",
-    "verify": "node --check src/server.js && node --check src/app.js && node --test tests/orion-oop.test.js"
+    "verify": "node --check src/server.js && node --check src/app.js && node --test tests/orion-oop.test.js",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "docker:restart": "docker compose restart backend",
+    "docker:status": "docker compose ps",
+    "docker:logs": "docker compose logs -f backend",
+    "qa:rate-limit": "node ../qa-rate-limit/rate-limit-backend.mjs --all-profiles --window-ms=5000 --concurrency=10",
+    "qa:risk:audit": "node ../qa-rate-limit/risk-audit.mjs"
   },
   "dependencies": {
     "bcrypt": "^5.1.1",
